@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    /* ============================
+       ESM / NODE
+    ============================ */
+    "module": "ESNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2020",
+    "types": ["node"],
+    "lib": ["ES2020"],
+
+    /* ============================
+       PROJECT STRUCTURE
+    ============================ */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* ============================
+       EMIT
+    ============================ */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "removeComments": false,
+
+    /* ============================
+       STRICTNESS
+    ============================ */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* ============================
+       MODULE SAFETY
+    ============================ */
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noUncheckedSideEffectImports": true,
+
+    /* ============================
+       INTEROP
+    ============================ */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+
+    /* ============================
+       PERFORMANCE
+    ============================ */
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

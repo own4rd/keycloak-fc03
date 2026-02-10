@@ -1,0 +1,29 @@
+{
+  "name": "authentication-flow",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "authorization-code": "nodemon --exec ts-node-esm ./authorization-code-flow/src/index.ts",
+    "implicit": "cd implicit-flow && npm run dev"
+  },
+  "workspaces": [
+    "implicit-flow"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/express-session": "^1.18.2",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
