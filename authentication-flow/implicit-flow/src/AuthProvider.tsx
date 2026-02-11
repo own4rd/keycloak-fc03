@@ -1,12 +1,16 @@
 import { PropsWithChildren, createContext, useCallback, useState } from "react";
 import * as utils from "./utils";
-import type { JWTPayload } from "jose";
+import { JWTPayload } from "jose";
 
 type AuthContextProps = {
   auth: JWTPayload | null;
   makeLoginUrl: () => string;
   makeLogoutUrl: () => string;
-  login: (accessToken: string, idToken: string, state: string) => JWTPayload;
+  login: (
+    accessToken: string,
+    idToken: string,
+    state: string
+  ) => JWTPayload;
 };
 
 const initContextData: AuthContextProps = {

@@ -20,9 +20,15 @@ export function Callback() {
 
     if (!accessToken || !idToken || !state) {
       navigate("/login");
+      return;
     }
 
-    login(accessToken, idToken, state);
+    try {
+      login(accessToken, idToken, state);
+    } catch (e) {
+      console.error(e);
+      navigate("/login");
+    }
 
   }, [hash, login, auth, navigate]);
 
